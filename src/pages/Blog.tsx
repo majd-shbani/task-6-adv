@@ -21,7 +21,7 @@ const remainingBlogs = useSelector(remainingBlogsHome)
                         )
                     })}
                 </div>
-                <div className="max-w-[600px] myBP:max-w-3xl w-[60%]">
+                <div className="max-w-[600px] myBP:max-w-3xl ">
                     {selectedItem && (<Card blog={selectedItem} key= {selectedItem.id}/>)}
                     <div className="pb-3 pt-8 sm:py-8 myBP:pt-8 myBP:pb-spacing30 hidden myBP:block"><NewLatters /></div>
                 </div>
